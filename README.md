@@ -7,6 +7,7 @@ Interested in Software Development
 - student Grade Calculator(https://github.com/nallapareddyneeraja-web/python-beginner-projects)
 - Number Guessing Name(https://github.com/nallapareddyneeraja-web/number-guessing-game)
 - Password Generator(https://github.com/nallapareddyneeraja-web/python_password_Generator)
+- Rock Paper Scissors(https://github.com/nallapareddyneeraja-web/python_Rock_paper_scissors)
 ## Skills
 - python
 - HTML
